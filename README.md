@@ -117,7 +117,7 @@ Principal Component Analysis reduces dimensionality while preserving variance, r
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/anaya33/transaction-pattern-analysis.git
+   git clone https://github.com/cospan1602/transaction-pattern-analysis.git
    cd transaction-pattern-analysis
    ```
 
@@ -201,7 +201,7 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 
 **Star this repo if you found it helpful!**
 
-[View Live Project](https://anaya33.github.io/transaction-pattern-analysis/) · [Download JSON Data](./Bakery_Sales1.json.zip)
+[View Live Project](https://cospan1602.github.io/transaction-pattern-analysis/) · [Download JSON Data](./Bakery_Sales1.json.zip)
 
 </div>
 
